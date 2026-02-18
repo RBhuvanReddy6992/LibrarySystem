@@ -1,0 +1,54 @@
+/* Page background container */
+.auth-container {
+  display: flex;                /* enable flex */
+  justify-content: center;      /* horizontal center */
+  align-items: center;          /* vertical center */
+  width: 100vw;                 /* full viewport width */
+  height: 100vh;                /* full viewport height */
+  margin: 0;                    /* remove default body margin */
+  padding: 0;                   /* no padding */
+  box-sizing: border-box;
+  background-color: #e0f7fa;    /* change to your desired background color */
+}
+
+/* Form card */
+.auth-form {
+  background-color: #115478;     /* form card color */
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 100%;                  /* take full width of its container */
+  max-width: 400px;             /* but limit max width */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Inputs */
+.auth-form input {
+  width: 100%;                  /* fill width of form card */
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #1e3a8a;
+  font-size: 16px;
+  color: #1e1e1e;
+}
+
+/* Button */
+.auth-form button {
+  width: 100%;                  /* fill width of form card */
+  padding: 12px;
+  background-color: #1e3a8a;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-form button:hover {
+  background-color: #3b5998;
+}

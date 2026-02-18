@@ -1,0 +1,256 @@
+/* Reset html and body to cover full viewport */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+  background-color: #ffffff; /* White background */
+}
+
+/* Apply box-sizing to all elements */
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+/* Body as flex container to cover full viewport */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100vw;
+}
+
+/* Hero Section - Cover full width and flexible height */
+.hero-section {
+  flex: 0 0 auto; /* Let content determine height */
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f4f6;
+  padding: 40px 20px;
+  margin: 0;
+}
+
+/* Hero card - full width container */
+.hero-card {
+  width: 100vw;
+  max-width: 1400px; /* Increased max-width */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d8dce3;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  padding: 40px; /* Increased padding */
+  margin: 0;
+}
+
+/* Hero text */
+.hero-text {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.hero-text h1 {
+  font-size: 42px; /* Larger font size */
+  font-weight: bold;
+  color: #1e3a8a;
+  margin: 0 0 20px 0;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  font-size: 22px; /* Larger font size */
+  color: #333;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Hero image */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 500px; /* Larger image */
+  height: auto;
+  max-height: 400px; /* Limit height */
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Features Section - Cover full width and take remaining space */
+.features-section {
+  flex: 1; /* Take all available space */
+  width: 100vw;
+  background-color: #d8dce3;
+  padding: 60px 20px; /* Increased padding */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Align to top */
+  align-items: center;
+  margin: 0;
+}
+
+/* Features container - full width but centered content */
+.features-container {
+  width: 100%;
+  max-width: 1400px; /* Match hero card max-width */
+}
+
+/* Features title */
+.features-title {
+  font-size: 36px; /* Larger font */
+  font-weight: bold;
+  color: #1e3a8a;
+  margin: 0 0 60px 0;
+}
+
+/* Cards container */
+.features-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px; /* Increased gap */
+  width: 100%;
+  margin: 0;
+}
+
+/* Individual feature card - larger */
+.feature-card {
+  background-color: #d8dce3;
+  padding: 30px; /* Increased padding */
+  border-radius: 16px; /* Larger radius */
+  flex: 1 1 280px; /* Minimum width increased */
+  max-width: 350px; /* Maximum width increased */
+  min-height: 220px; /* Minimum height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px); /* Larger hover effect */
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.feature-card h3 {
+  font-size: 24px; /* Larger font */
+  margin: 0 0 15px 0;
+  color: #1e3a8a;
+}
+
+.feature-card p {
+  font-size: 18px; /* Larger font */
+  color: #333;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Footer - full width at bottom */
+.footer {
+  width: 100vw;
+  padding: 40px 0; /* Increased padding */
+  background-color: #1e3a8a;
+  color: #fff;
+  text-align: center;
+  font-size: 18px; /* Larger font */
+  margin-top: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+    width: 95vw;
+  }
+  
+  .hero-text {
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+  
+  .hero-text h1 {
+    font-size: 32px;
+  }
+  
+  .hero-text p {
+    font-size: 18px;
+  }
+  
+  .hero-image img {
+    max-width: 100%;
+    max-height: 300px;
+  }
+  
+  .features-title {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+  
+  .feature-card {
+    flex: 1 1 100%;
+    max-width: 400px;
+    padding: 25px;
+  }
+  
+  .feature-card h3 {
+    font-size: 22px;
+  }
+  
+  .feature-card p {
+    font-size: 16px;
+  }
+}
+
+/* For very large screens */
+@media (min-width: 1400px) {
+  .hero-card {
+    padding: 60px;
+  }
+  
+  .hero-text h1 {
+    font-size: 48px;
+  }
+  
+  .hero-text p {
+    font-size: 24px;
+  }
+  
+  .features-section {
+    padding: 80px 20px;
+  }
+  
+  .features-title {
+    font-size: 42px;
+    margin-bottom: 80px;
+  }
+  
+  .feature-card {
+    max-width: 400px;
+    min-height: 250px;
+    padding: 40px;
+  }
+  
+  .feature-card h3 {
+    font-size: 28px;
+  }
+  
+  .feature-card p {
+    font-size: 20px;
+  }
+}

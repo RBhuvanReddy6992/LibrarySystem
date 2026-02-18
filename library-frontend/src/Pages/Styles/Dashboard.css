@@ -1,0 +1,45 @@
+/* Dashboard Layout */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;  /* full viewport height */
+  width: 100vw;       /* full viewport width */
+  overflow: hidden;   /* prevent scrollbars from flex items */
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;           /* fixed width */
+  background-color: #1e3a8a;
+  color: #fff;
+  padding: 30px 20px;
+  box-sizing: border-box; /* include padding in width */
+  flex-shrink: 0;         /* prevent shrinking */
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 12px 15px;
+  font-size: 16px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  padding-left: 20px; /* smooth hover effect */
+}
+
+/* Main Content */
+.dashboard-content {
+  flex: 1;               /* take remaining width */
+  padding: 40px;
+  background-color: #839eb8;
+  overflow-y: auto;      /* scroll content if it overflows */
+  box-sizing: border-box;
+}

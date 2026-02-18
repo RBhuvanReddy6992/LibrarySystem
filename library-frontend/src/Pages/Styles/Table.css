@@ -1,0 +1,107 @@
+/* Wrapper */
+.table-container {
+  width: 100%;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+/* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+/* Table Head */
+.table thead {
+  background-color: #1e3a8a;
+}
+
+.table thead th {
+  padding: 14px;
+  color: white;
+  font-size: 15px;
+  text-align: left;
+  letter-spacing: 0.5px;
+}
+
+/* Table Body */
+.table tbody tr {
+  transition: background 0.3s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+.table td {
+  padding: 14px;
+  font-size: 15px;
+  color: #334155;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Action Buttons */
+.table-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Edit Button */
+.btn-edit {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.btn-edit:hover {
+  background: #1d4ed8;
+}
+
+/* Delete Button */
+.btn-delete {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.btn-delete:hover {
+  background: #b91c1c;
+}
+
+/* Add Button (Top Right) */
+.btn-add {
+  background: #1e3a8a;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.btn-add:hover {
+  background: #16327a;
+}
+
+/* Empty State */
+.table-empty {
+  text-align: center;
+  padding: 30px;
+  font-size: 16px;
+  color: #64748b;
+}
